@@ -30,7 +30,10 @@ yarn-error.*
 .DS_Store
 *.pem
 
-# local env files
+# local builds / apks
+releases/
+*.apk
+
 .env*.local
 
 # typescript
